@@ -16,7 +16,7 @@
     "Variants"
   ],
   "author": "Iman Nazari",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "A lightweight posthog wrapper for managing A/B test variations and feature flags",
   "devDependencies": {
     "standard-version": "^9.5.0",
